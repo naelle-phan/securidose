@@ -1,0 +1,147 @@
+{
+  "version": 1,
+  "assetVersion": "1.3",
+  "images": {
+    "assembled": "assembled.webp",
+    "exploded": "exploded.webp",
+    "mechanism": "mechanism.webp",
+    "align": "cycle-align.webp",
+    "press": "cycle-press.webp",
+    "collect": "cycle-collect.webp"
+  },
+  "model": {
+    "file": "securidose.glb",
+    "clips": {
+      "explode": {
+        "name": "Explode",
+        "markers": {
+          "open": 2
+        }
+      },
+      "dispense": {
+        "name": "DispenseDemo",
+        "markers": {
+          "align": 1.25,
+          "press": 2.5833333333333335,
+          "passage": 3.375,
+          "collect": 6.0
+        },
+        "phaseStarts": {
+          "align": 0.0,
+          "press": 1.5833333333333333,
+          "collect": 4.5
+        },
+        "pressCloseUp": [
+          2.0,
+          2.875
+        ],
+        "domeContactHold": [
+          2.2083333333333335,
+          2.25
+        ]
+      }
+    },
+    "views": {
+      "assembled": {
+        "camera": {
+          "position": [
+            0.188022,
+            0.286626,
+            0.304253
+          ],
+          "target": [
+            -0.0,
+            0.061,
+            -0.0
+          ]
+        }
+      },
+      "exploded": {
+        "camera": {
+          "position": [
+            0.309544,
+            0.410848,
+            0.579175
+          ],
+          "target": [
+            0.0095,
+            0.1545,
+            -0.018
+          ]
+        },
+        "pose": {
+          "clip": "explode",
+          "marker": "open"
+        }
+      },
+      "mechanism": {
+        "camera": {
+          "position": [
+            0.26386,
+            0.162558,
+            0.19176
+          ],
+          "target": [
+            -0.015629,
+            0.049399,
+            0.039064
+          ]
+        },
+        "hide": [
+          "ShellUpper",
+          "ShellLower",
+          "ChuteWallFront",
+          "ChuteWallRight"
+        ],
+        "pose": {
+          "clip": "dispense",
+          "marker": "passage"
+        }
+      }
+    },
+    "cycle": {
+      "align": {
+        "pose": {
+          "clip": "dispense",
+          "marker": "align"
+        },
+        "camera": {
+          "position": [
+            0.108967,
+            0.097781,
+            0.058727
+          ],
+          "target": [
+            0.021,
+            0.08,
+            0.011
+          ]
+        }
+      },
+      "press": {
+        "pose": {
+          "clip": "dispense",
+          "marker": "press"
+        },
+        "camera": {
+          "position": [
+            0.099448,
+            0.076827,
+            0.050136
+          ],
+          "target": [
+            0.022,
+            0.069,
+            0.011
+          ]
+        }
+      },
+      "collect": {
+        "pose": {
+          "clip": "dispense",
+          "marker": "collect"
+        }
+      }
+    }
+  }
+}

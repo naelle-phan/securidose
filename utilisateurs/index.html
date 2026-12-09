@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Utilisateurs et aidants · SecuriDose</title>
+<meta name="description" content="Explorez le prototype SecuriDose et apprenez les gestes envisagés, de l’officine au domicile.">
+<link rel="icon" href="/assets/favicon.png"><link rel="stylesheet" href="/styles.css">
+<script type="importmap">{"imports":{"three":"/vendor/three/build/three.module.min.js"}}</script>
+<script type="module" src="/journey.js"></script></head>
+<body><a href="#contenu" class="skip">Aller au contenu</a>
+<header class="top"><div class="wrap"><a class="logo" href="/" aria-label="SecuriDose, accueil"><img src="/assets/logo.png" width="181" height="65" alt="SecuriDose"></a>
+<nav class="nav" aria-label="Navigation principale">
+<a href="/">Découvrir</a>
+<a href="/pharmaciens/">Pharmaciens</a>
+<a href="/utilisateurs/" aria-current="page">Utilisateurs et aidants</a>
+</nav></div></header>
+<main class="wrap" id="contenu" tabindex="-1" data-deck>
+<header class="page-head"><div><p class="eyebrow">Utilisateurs et aidants · simulation</p><h1>Les gestes du quotidien<span class="mark">.</span></h1></div><p class="lead">Repérez les signaux, observez la distribution et essayez le retrait sur un boîtier factice.</p></header>
+<div class="lesson-layout"><nav class="lesson-menu" aria-label="Étapes du parcours">
+<div class="lesson-meter" id="lesson-meter" hidden><label class="fine" for="lesson-progress" id="lesson-count">Étape 1 sur 6</label><progress id="lesson-progress" max="6" value="1"></progress></div>
+<ol><li><a href="#ecran" data-step="ecran"><span aria-hidden="true">01</span>Lire l’écran</a></li><li><a href="#disponibilite" data-step="disponibilite"><span aria-hidden="true">02</span>Voyant vert</a></li><li><a href="#recuperer" data-step="recuperer"><span aria-hidden="true">03</span>Récupérer une unité</a></li><li><a href="#anomalie" data-step="anomalie"><span aria-hidden="true">04</span>Voyant rouge</a></li><li><a href="#recharge" data-step="recharge"><span aria-hidden="true">05</span>Recharge</a></li><li><a href="#retour" data-step="retour"><span aria-hidden="true">06</span>Retour à l’officine</a></li></ol>
+</nav><div class="lesson-content"><section class="lesson" data-lesson id="ecran" aria-labelledby="titre-ecran"><h2 id="titre-ecran" tabindex="-1">Lire l’écran</h2><p class="lead">Touchez l’écran du boîtier pour repérer les deux informations utiles.</p>
+<div class="activity" data-points><div class="demo-stage assembled product-hotspots" data-product-hotspots>
+<figure><img src="/assets/product/assembled.webp" width="800" height="560" alt="Boîtier SecuriDose assemblé avec écran, voyants, panneau photovoltaïque et tiroir."></figure>
+<div class="hotspots"><button type="button" class="hotspot" data-point="clock" data-x="0.303" data-y="0.406" aria-label="Prochaine prise" aria-pressed="false"></button><button type="button" class="hotspot" data-point="battery" data-x="0.4" data-y="0.451" aria-label="Niveau de la batterie" aria-pressed="false"></button></div></div>
+<div class="actions"><button type="button" class="button quiet" data-point="clock" aria-pressed="false">Prochaine prise</button><button type="button" class="button quiet" data-point="battery" aria-pressed="false">Batterie</button></div><p class="lesson-status" role="status">Choisissez une indication sur l’écran.</p></div>
+<details><summary>Qui règle l’horaire ?</summary><p>Le pharmacien paramètre le boîtier selon la prescription. L’écran à domicile sert à la consultation.</p></details></section><section class="lesson" data-lesson id="disponibilite" aria-labelledby="titre-disponibilite"><h2 id="titre-disponibilite" tabindex="-1">Reconnaître le signal vert</h2><p class="lead">Sélectionnez le voyant vert pour voir ce qu’il indique.</p>
+<div class="activity" data-points><div class="demo-stage assembled product-hotspots" data-product-hotspots>
+<figure><img src="/assets/product/assembled.webp" width="800" height="560" alt="Boîtier SecuriDose assemblé avec écran, voyants, panneau photovoltaïque et tiroir."></figure>
+<div class="hotspots"><button type="button" class="hotspot" data-point="ready" data-x="0.498" data-y="0.481" aria-label="Voyant vert de disponibilité" aria-pressed="false"></button></div></div>
+<div class="actions"><button type="button" class="button quiet" data-point="ready" aria-pressed="false">Lire le voyant vert</button></div><p class="lesson-status" role="status"></p></div></section><section class="lesson" data-lesson id="recuperer" aria-labelledby="titre-recuperer"><h2 id="titre-recuperer" tabindex="-1">Récupérer une unité</h2><p class="lead">Observez la mise à disposition, puis confirmez le retrait de l’unité factice.</p>
+<div class="activity" data-user-cycle><div class="demo-stage" data-user-stage><figure><img data-user-poster src="/assets/product/assembled.webp" width="800" height="560" alt="Boîtier de démonstration assemblé."></figure><div class="learner-model" hidden></div></div>
+<div class="actions"><button type="button" class="button primary" data-user-play>Observer la distribution</button><button type="button" class="button quiet" data-user-collect disabled>Récupérer l’unité</button><button type="button" class="button quiet" data-user-3d>Voir en 3D</button></div>
+<p class="lesson-status" role="status">Une seule unité sort à chaque cycle.</p></div>
+<details><summary>Une unité et une prise</summary><p>Une prise prescrite peut comporter plusieurs unités. Le dispositif attend le retrait de l’unité précédente avant un autre cycle prévu.</p></details></section><section class="lesson" data-lesson id="anomalie" aria-labelledby="titre-anomalie"><h2 id="titre-anomalie" tabindex="-1">Reconnaître une anomalie</h2><p class="lead">Déclenchez une simulation et observez le signal rouge.</p>
+<div class="activity" data-points><div class="demo-stage assembled product-hotspots" data-product-hotspots>
+<figure><img src="/assets/product/assembled.webp" width="800" height="560" alt="Boîtier SecuriDose assemblé avec écran, voyants, panneau photovoltaïque et tiroir."></figure>
+<div class="hotspots"><button type="button" class="hotspot red" data-point="alert" data-x="0.526" data-y="0.494" aria-label="Voyant rouge d’anomalie" aria-pressed="false"></button></div></div>
+<div class="actions"><button type="button" class="button quiet" data-point="alert" aria-pressed="false">Simuler une anomalie</button><button type="button" class="button quiet" data-sound>Écouter le signal simulé</button></div><p class="lesson-status" role="status">Exercice de reconnaissance des signaux du boîtier.</p></div>
+<details><summary>Si une distribution est incertaine</summary><p>Le boîtier signale l’anomalie et n’enchaîne pas de nouvelle distribution automatiquement. La conduite à tenir doit être expliquée à la remise selon la procédure retenue avec les professionnels.</p></details></section><section class="lesson" data-lesson id="recharge" aria-labelledby="titre-recharge"><h2 id="titre-recharge" tabindex="-1">Comprendre la recharge</h2><p class="lead">Repérez la batterie et le panneau photovoltaïque sur le boîtier.</p>
+<div class="activity" data-points><div class="demo-stage assembled product-hotspots" data-product-hotspots>
+<figure><img src="/assets/product/assembled.webp" width="800" height="560" alt="Boîtier SecuriDose assemblé avec écran, voyants, panneau photovoltaïque et tiroir."></figure>
+<div class="hotspots"><button type="button" class="hotspot" data-point="solar" data-x="0.535" data-y="0.287" aria-label="Panneau photovoltaïque" aria-pressed="false"></button><button type="button" class="hotspot" data-point="battery-charge" data-x="0.4" data-y="0.451" aria-label="Batterie rechargeable" aria-pressed="false"></button></div></div>
+<div class="actions"><button type="button" class="button quiet" data-point="battery-charge" aria-pressed="false">Recharge conventionnelle</button><button type="button" class="button quiet" data-point="solar" aria-pressed="false">Appoint photovoltaïque</button></div>
+<p class="lesson-status" role="status">La recharge conventionnelle alimente la batterie. Le panneau apporte un appoint.</p></div>
+<details><summary>Modalités de recharge</summary><p>Les modalités pratiques de recharge doivent figurer dans la notice expliquée en officine.</p></details></section><section class="lesson" data-lesson id="retour" aria-labelledby="titre-retour"><h2 id="titre-retour" tabindex="-1">Rapporter le boîtier</h2><p class="lead">En fin de traitement, rapportez le boîtier à la pharmacie.</p>
+<div class="activity" data-return><div class="demo-stage assembled short"><figure><img src="/assets/product/assembled.webp" width="800" height="560" alt="SecuriDose fermé, prêt à être rapporté à l’officine."></figure></div>
+<div class="path-return"><span>Domicile</span><span class="link-line" aria-hidden="true"></span><span>Officine</span></div>
+<div class="actions"><button type="button" class="button primary" data-return-action>Simuler le retour</button></div><p class="lesson-status" role="status"></p></div>
+<details><summary>Après le retour</summary><p>L’officine reçoit le boîtier. Son contrôle et son entretien précèdent toute nouvelle attribution.</p></details></section>
+<div class="lesson-controls" id="lesson-controls" hidden><button type="button" class="button quiet" id="lesson-back">Étape précédente</button><button type="button" class="button primary" id="lesson-next">Étape suivante</button></div>
+</div></div></main>
+<footer class="foot"><div class="wrap"><p class="fine">SecuriDose · Prototype non thérapeutique. Démonstrations avec plaquette et unités factices.</p>
+<nav aria-label="Informations sur le projet"><a href="/projet/#chiffres">Chiffres clés</a><a href="/projet/#equipe">Équipe</a><a href="/projet/#contact">Contact</a></nav></div></footer></body></html>

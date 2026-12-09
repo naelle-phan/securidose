@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Exploration du prototype · SecuriDose</title>
+<meta name="description" content="Explorez le prototype SecuriDose et apprenez les gestes envisagés, de l’officine au domicile.">
+<link rel="icon" href="/assets/favicon.png"><link rel="stylesheet" href="/styles.css">
+<script type="importmap">{"imports":{"three":"/vendor/three/build/three.module.min.js"}}</script>
+<script type="module" src="/site.js"></script></head>
+<body><a href="#contenu" class="skip">Aller au contenu</a>
+<header class="top"><div class="wrap"><a class="logo" href="/" aria-label="SecuriDose, accueil"><img src="/assets/logo.png" width="181" height="65" alt="SecuriDose"></a>
+<nav class="nav" aria-label="Navigation principale">
+<a href="/">Découvrir</a>
+<a href="/pharmaciens/" aria-current="page">Pharmaciens</a>
+<a href="/utilisateurs/">Utilisateurs et aidants</a>
+</nav></div></header>
+<main class="wrap" id="contenu" tabindex="-1"><header class="explorer-head"><p class="eyebrow">Prototype · factices</p><h1>Explorer le mécanisme<span class="mark">.</span></h1><p class="lead">Ouvrez la vue 3D pour tourner et zoomer, ou suivez le cycle en images.</p><p class="fine"><a href="/pharmaciens/#explorer">Revenir au parcours pharmaciens</a></p></header>
+<section class="demo" id="demonstration" aria-label="Exploration interactive" tabindex="-1">
+      <div class="wrap">
+        
+        <div class="demo-grid">
+          <div class="demo-visual">
+            <div class="view-controls" role="group" aria-label="Vues du prototype">
+              <button type="button" data-view="assembled" aria-pressed="true" disabled>Boîtier assemblé</button>
+              <button type="button" data-view="exploded" aria-pressed="false" disabled>Vue éclatée</button>
+              <button type="button" data-view="mechanism" aria-pressed="false" disabled>Voir le mécanisme</button>
+            </div>
+            <div class="viewer-dock" data-mode="assembled">
+              <div class="viewer-tools">
+                <button class="button button-outline" id="model-toggle" type="button" hidden>Activer la 3D</button>
+                <button class="button quiet" id="zoom-in" type="button" hidden>Zoom +</button><button class="button quiet" id="zoom-out" type="button" hidden>Zoom −</button><span id="model-status" role="status"></span>
+              </div>
+              <figure class="viewer">
+                <div class="viewer-stage">
+                  <img id="demo-image" src="/assets/product/assembled.webp" width="800" height="560"
+                    alt="Boîtier SecuriDose assemblé, avec écran, tiroir et panneau photovoltaïque.">
+                  <div id="model-slot" hidden></div>
+                  <div class="exploded-labels" id="exploded-labels" aria-hidden="true" hidden>
+                    <span class="part-label" data-node="Molette Y.001" data-x=".483" data-y=".587" data-side="right">Cadre réglable</span>
+                    <span class="part-label" data-node="Fond de vérification" data-x=".415" data-y=".838" data-side="left">Godet</span>
+                  </div>
+                </div>
+                <figcaption id="demo-caption" aria-live="polite" aria-atomic="true">
+                  <div class="caption-heading">
+                    <strong id="view-title">Boîtier assemblé</strong>
+                    <span class="image-source" id="demo-source" hidden></span>
+                  </div>
+                  <span id="view-description">L’écran indique la prochaine distribution. L’unité est accessible dans le logement en façade.</span>
+                  <ol class="drop-route" id="drop-route" aria-label="Trajet de l’unité factice" hidden>
+                    <li>Alvéole</li>
+                    <li><span aria-hidden="true">→</span> Trémie</li>
+                    <li><span aria-hidden="true">→</span> Godet du tiroir</li>
+                  </ol>
+                </figcaption>
+              </figure>
+            </div>
+            <noscript><p>Activez JavaScript pour explorer les vues et le cycle.</p></noscript>
+          </div>
+
+          <aside class="cycle" aria-labelledby="cycle-title">
+            <h3 id="cycle-title">Cycle de distribution</h3>
+            <ol class="cycle-list">
+              <li><button type="button" data-cycle="align" aria-pressed="false" disabled><span class="stage-number" aria-hidden="true">1</span><span class="stage-label" aria-hidden="true">Alvéole</span><span class="stage-label-long">Alignement sur l’alvéole</span></button></li>
+              <li><button type="button" data-cycle="press" aria-pressed="false" disabled><span class="stage-number" aria-hidden="true">2</span><span class="stage-label" aria-hidden="true">Pression</span><span class="stage-label-long">Pression du piston</span></button></li>
+              <li><button type="button" data-cycle="collect" aria-pressed="false" disabled><span class="stage-number" aria-hidden="true">3</span><span class="stage-label" aria-hidden="true">Collecte</span><span class="stage-label-long">Collecte de l’unité</span></button></li>
+            </ol>
+            <button type="button" class="button button-green cycle-play" id="cycle-play" disabled>Lancer le cycle</button>
+          </aside>
+        </div>
+      </div>
+    </section>
+</main>
+<footer class="foot"><div class="wrap"><p class="fine">SecuriDose · Prototype non thérapeutique. Démonstrations avec plaquette et unités factices.</p>
+<nav aria-label="Informations sur le projet"><a href="/projet/#chiffres">Chiffres clés</a><a href="/projet/#equipe">Équipe</a><a href="/projet/#contact">Contact</a></nav></div></footer></body></html>
